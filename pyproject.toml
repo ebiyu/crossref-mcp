@@ -8,7 +8,7 @@ license = { text = "MIT" }
 authors = [{ name = "ebiyu", email = "yusuke@ebihara.me" }]
 keywords = ["mcp", "crossref", "doi", "bibliography", "scholarly"]
 dependencies = [
-    "mcp>=1.2.0",
+    "mcp>=1.2.0,<2",
     "httpx>=0.27.0",
 ]
 
